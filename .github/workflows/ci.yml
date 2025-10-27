@@ -87,4 +87,3 @@ jobs:
             --repository ${{ secrets.CODEARTIFACT_REPOSITORY }} \
             --format pypi --query repositoryEndpoint --output text)
           twine upload --repository-url $REPO_URL -u aws -p $CODEARTIFACT_AUTH_TOKEN dist/*.whl
-Add GitHub Actions CI workflow
